@@ -1,6 +1,6 @@
 module github.com/jazware/voicetrain
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/jazware/voicetrain/telemetry v0.0.0-00010101000000-000000000000
